@@ -1,0 +1,32 @@
+﻿<Properties StartupConfiguration="{19C55E58-801A-8C8C-D959-73D01361CBD5}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/DrawRenderer.cs">
+    <Files>
+      <File FileName="Assets/Scripts/Slicer.cs" Line="88" Column="67" />
+      <File FileName="Assets/Scripts/MenuController.cs" Line="78" Column="14" />
+      <File FileName="Assets/Scripts/LaserRenderer.cs" Line="25" Column="40" />
+      <File FileName="Assets/Scripts/OriginalPositionMapper.cs" Line="135" Column="13" />
+      <File FileName="Assets/DrawRenderer.cs" Line="113" Column="49" />
+      <File FileName="Assets/Scripts/RaycastGrab.cs" Line="65" Column="60" />
+      <File FileName="Assets/Scripts/SpawnPosition.cs" Line="1" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Personal VR Project" expanded="True">
+            <Node name="Assets" expanded="True">
+              <Node name="Scripts" expanded="True" />
+              <Node name="DrawRenderer.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="8c624a57-2ba6-4cbf-95d0-b9940da3d73b" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>
