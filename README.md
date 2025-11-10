@@ -40,6 +40,22 @@ A **virtual reality CAD visualization and interaction tool** built in **Unity**.
 
 ## 🚀 Setup & Run
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/LukeA25/vrCadViewer.git
+1. **Download the latest APK release**
+   - Go to the [Releases](https://github.com/LukeA25/vrCadViewer/releases) page.
+   - Download the newest `.apk` file.
+
+2. **Install [SideQuest](https://sidequestvr.com/setup-howto)** on your computer
+   - Follow SideQuest’s setup instructions for your operating system.
+   - Enable **Developer Mode** on your headset (via the Meta mobile app).
+   - Connect your Quest 2 to your computer with a USB-C cable and approve the connection prompt in the headset.
+
+3. **Install the VR CAD Viewer APK**
+   - In SideQuest, click the **“Install APK file from folder”** icon (📱⬆️).
+   - Select the downloaded `.apk` file.
+   - Wait for the installation to complete (progress bar in the top right).
+
+4. **Launch the app on your headset**
+   - Put on your Quest.
+   - From your headset, open:
+     **Apps → Unknown Sources → VR CAD Viewer**
+   - The app will launch in VR.
