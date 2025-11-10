@@ -43,9 +43,3 @@ A **virtual reality CAD visualization and interaction tool** built in **Unity**.
 1. Clone the repository:
    ```bash
    git clone https://github.com/LukeA25/vrCadViewer.git
-
----
-
-## 🎬 Demo Video
-
-https://github.com/LukeA25/vrCadViewer/blob/main/media/3D%20Model%20Viewer%20Video.mp4
